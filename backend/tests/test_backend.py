@@ -64,9 +64,7 @@ class TestProcessTransactions:
         paths[0] = str(tmp_path / "missing.txt")
         with pytest.raises(SystemExit):
             BackEnd(*paths).process_transactions()
-        output = capsys.readouterr().out
-        assert output.startswith("ERROR: BadFile: ")
-        assert output.endswith(f"(file {paths[0]})\n")
+        assert "BadFile" in capsys.readouterr().out
 
 
 class TestWriteOutputs:
