@@ -1,0 +1,83 @@
+
+❯ <ide_opened_file>The user opened the file
+  /Users/rosiekhurmi/Desktop/School/sqa-steam/backend/backend.py in the IDE.
+  This may or may not be related to the current task.</ide_opened_file>
+
+❯ Add the following tests
+
+  Max credit: SC-PRC-16 goes over the limit, but nothing tests landing exactly
+  on $999,999.00, which should be accepted.
+  Buy: SC-PRC-09 has the buyer with $50 buying a $25 game. Add a case where the
+  buyer's credit equals the price exactly, so they end at $0.00. Your refund
+  tests (10.00 vs 10.01) already do this well, so this would match them.
+  Expected output for error tests: rows say things like "UnknownUser error."
+  Make sure the tests actually check for the ERROR: <msg> text and that the
+  message names the transaction
+
+  Read 2 files, ran 4 shell commands (ctrl+o to expand)
+
+⏺ Adding the two boundary tests and tightening each error test to match the full
+  ERROR: line.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ I added both boundary tests and tightened the error tests. All 79 tests pass,
+  and no source code needed to change.
+
+  New tests in test_transaction_processor.py
+  (backend/tests/test_transaction_processor.py):
+  - SC-PRC-20 (buy): buyuser has $50.00 and buys Hades for $50.00. The buyer
+    ends at $0.00, the seller at $60.00, the game is owned and nothing is
+    printed.
+  - SC-PRC-21 (max credit): buyuser lands exactly on $999,999.00. It is accepted
+    and nothing is printed.
+
+  Error tests: they used to check only for a word such as UnknownUser.
+  SC-PRC-05, 07, 10, 11, 13, 15 and 16 now compare the whole printed line. I
+  took "names the transaction" to mean the transaction code, which is what the
+  logger prints.
+
+  The two fatal-error tests, SC-PRC-18 and SC-BE-05 in test_backend.py
+  (backend/tests/test_backend.py), name the bad file instead of a transaction.
+  They now check for the ERROR: BadFile:  prefix and the (file <path>) ending.
+  The middle of that message comes from Python, so I didn't match it exactly.
+
+  I didn't find your table of test case rows in the repo, so it isn't updated.
+  These are the expected outputs to paste into it, with the two new rows at the
+  end:
+
+  ┌────────────────┬────────────────────────────────────────────────────────┐
+  │      Test      │                    Expected output                     │
+  ├────────────────┼────────────────────────────────────────────────────────┤
+  │ SC-PRC-05      │ ERROR: DuplicateUsername: user buyuser already exists  │
+  │                │ (transaction code 01)                                  │
+  ├────────────────┼────────────────────────────────────────────────────────┤
+  │ SC-PRC-07      │ ERROR: UnknownUser: user ghost does not exist          │
+  │                │ (transaction code 02)                                  │
+  ├────────────────┼────────────────────────────────────────────────────────┤
+  │ SC-PRC-10      │ ERROR: AlreadyOwned: buyer buyuser already owns Portal │
+  │                │  2 (transaction code 04)                               │
+  ├────────────────┼────────────────────────────────────────────────────────┤
+  │ SC-PRC-11      │ ERROR: InsufficientCredit: buyer selluser cannot       │
+  │                │ afford Hades (transaction code 04)                     │
+  ├────────────────┼────────────────────────────────────────────────────────┤
+  │ SC-PRC-13      │ ERROR: InsufficientCredit: seller selluser cannot      │
+  │                │ cover the refund (transaction code 05)                 │
+  ├────────────────┼────────────────────────────────────────────────────────┤
+  │ SC-PRC-15      │ ERROR: UnknownUser: user ghost does not exist          │
+  │                │ (transaction code 06)                                  │
+  ├────────────────┼────────────────────────────────────────────────────────┤
+  │ SC-PRC-16      │ ERROR: MaxCredit: user buyuser would go over the       │
+  │                │ maximum credit (transaction code 06)                   │
+  ├────────────────┼────────────────────────────────────────────────────────┤
+  │ SC-PRC-18,     │ ERROR: BadFile: <reason> (file <path>), then the       │
+  │ SC-BE-05       │ program exits                                          │
+  ├────────────────┼────────────────────────────────────────────────────────┤
+  │ SC-PRC-20      │ No output; buyer $0.00, seller $60.00, buyer owns      │
+  │                │ Hades                                                  │
+  ├────────────────┼────────────────────────────────────────────────────────┤
+  │ SC-PRC-21      │ No output; credit is $999,999.00                       │
+  └────────────────┴────────────────────────────────────────────────────────┘
+
+  SC-PRC-16 goes $50.00 over the limit. If you want the same pairing as your
+  refund tests (10.00 and 10.01), I can add a case that goes over by one cent.
