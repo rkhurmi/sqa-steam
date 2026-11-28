@@ -114,7 +114,7 @@ class TransactionProcessor:
         if self._collection.owns(transaction.buyer, transaction.game_name):
             self._logger.constraint_error(
                 "AlreadyOwned",
-                f"Buyer {transaction.buyer} already owns {transaction.game_name}",
+                f"buyer {transaction.buyer} already owns {transaction.game_name}",
                 transaction,
             )
             return

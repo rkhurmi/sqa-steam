@@ -10,7 +10,7 @@ class TestConstraintError:
         ErrorLogger().constraint_error("DuplicateUsername", "user bob already exists",
                                        Transaction("01"))
         assert capsys.readouterr().out == \
-            "ERROR: DuplicateUsername - user bob already exists\n"
+            "ERROR: DuplicateUsername: user bob already exists (transaction code 01)\n"
 
 
 class TestFatalError:
