@@ -75,5 +75,5 @@ Expected result:
 
 ### Error handling
 
-- **Constraint errors** (duplicate username, insufficient credit, game already owned) are printed as `ERROR: <type>: <description> (transaction code NN)`. The transaction is skipped and processing continues.
+- **Constraint errors** (duplicate username, insufficient credit, game already owned) are printed as `ERROR: <type> - <description>`. The transaction is skipped and processing continues.
 - **Fatal errors** (a missing or malformed input file) are printed as `ERROR: BadFile: ... (file <path>)` and the program exits with code 1. No output files are written.

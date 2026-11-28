@@ -19,7 +19,7 @@ class ErrorLogger:
             transaction - the transaction that was rejected
         Returns nothing.
         """
-        print(f"ERROR: {type}: {description} (transaction code {transaction.code})")
+        print(f"ERROR: {type} - {description}")
 
     def fatal_error(self, type: str, description: str, file_name: str) -> None:
         """
