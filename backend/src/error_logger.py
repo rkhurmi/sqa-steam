@@ -1,6 +1,6 @@
 import sys
 
-from transaction import Transaction
+from backend.src.transaction import Transaction
 
 
 FATAL_EXIT_CODE = 1

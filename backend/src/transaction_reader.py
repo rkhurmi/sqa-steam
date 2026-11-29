@@ -1,5 +1,5 @@
-from error_logger import ErrorLogger
-from transaction import Transaction
+from backend.src.error_logger import ErrorLogger
+from backend.src.transaction import Transaction
 
 # Text placed between two fields on one line (a single space).
 SEPARATOR = " "

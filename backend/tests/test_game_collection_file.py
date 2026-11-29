@@ -1,4 +1,4 @@
-from game_collection_file import GameCollectionFile
+from backend.src.game_collection_file import GameCollectionFile
 
 # Sample lines in the fixed-width game collection file format.
 HADES_LINE = "Hades                      buyuser        "

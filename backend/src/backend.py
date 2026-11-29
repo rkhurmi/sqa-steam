@@ -23,9 +23,9 @@
 
 import sys
 
-from error_logger import ErrorLogger
-from transaction_processor import TransactionProcessor
-from transaction_reader import TransactionReader
+from backend.src.error_logger import ErrorLogger
+from backend.src.transaction_processor import TransactionProcessor
+from backend.src.transaction_reader import TransactionReader
 
 # Number of command line arguments the program needs (not counting the script name).
 EXPECTED_ARGUMENT_COUNT = 7

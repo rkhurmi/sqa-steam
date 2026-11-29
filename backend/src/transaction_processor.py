@@ -1,8 +1,8 @@
-from accounts_file import AccountsFile
-from available_games_file import AvailableGamesFile
-from error_logger import ErrorLogger
-from game_collection_file import GameCollectionFile
-from transaction import Transaction
+from backend.src.accounts_file import AccountsFile
+from backend.src.available_games_file import AvailableGamesFile
+from backend.src.error_logger import ErrorLogger
+from backend.src.game_collection_file import GameCollectionFile
+from backend.src.transaction import Transaction
 
 # ---- Transaction codes ----
 CODE_CREATE = "01"

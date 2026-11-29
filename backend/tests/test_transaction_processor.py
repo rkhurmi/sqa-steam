@@ -1,8 +1,8 @@
 import pytest
 
-from error_logger import ErrorLogger
-from transaction import Transaction
-from transaction_processor import TransactionProcessor
+from backend.src.error_logger import ErrorLogger
+from backend.src.transaction import Transaction
+from backend.src.transaction_processor import TransactionProcessor
 
 
 @pytest.fixture
