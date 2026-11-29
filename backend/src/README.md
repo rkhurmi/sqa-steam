@@ -17,7 +17,7 @@ Requires Python 3.10 or newer (the code uses `X | None` type hints).
 
 ### Sample run
 
-`backend/data/` holds a ready-made set of sample inputs:
+`backend/sample_data/` holds a ready-made set of sample inputs:
 
 | File | Contents |
 |---|---|
@@ -31,10 +31,10 @@ From the project root, write the new files to a separate folder so the sample in
 ```
 mkdir -p backend/output
 python3 backend/backend.py \
-    backend/data/daily_transactions.txt \
-    backend/data/users.txt \
-    backend/data/games.txt \
-    backend/data/collection.txt \
+    backend/sample_data/daily_transactions.txt \
+    backend/sample_data/users.txt \
+    backend/sample_data/games.txt \
+    backend/sample_data/collection.txt \
     backend/output/new_users.txt \
     backend/output/new_games.txt \
     backend/output/new_collection.txt
