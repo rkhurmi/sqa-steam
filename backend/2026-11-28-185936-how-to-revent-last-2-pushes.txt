@@ -1,0 +1,72 @@
+
+❯ <ide_opened_file>The user opened the file /Users/rosiekhurmi/Desktop/School/s
+  qa-steam/backend/tests/test_transaction_processor.py in the IDE. This may or
+  may not be related to the current task.</ide_opened_file>
+
+❯ how to revent last 2 pushes
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Your last 2 pushes were one commit each, both already on origin/main:
+
+  ┌─────────┬─────────────────┬───────────────────┐
+  │ Commit  │ Pushed (Nov 28) │      Message      │
+  ├─────────┼─────────────────┼───────────────────┤
+  │ 6def610 │ 18:37           │ update error logs │
+  ├─────────┼─────────────────┼───────────────────┤
+  │ 98aa3c7 │ 18:25           │ add more tests    │
+  └─────────┴─────────────────┴───────────────────┘
+
+  Recommended: revert them. This adds new commits that undo the changes and
+  keeps history intact:
+
+  git revert --no-edit 6def610 98aa3c7
+  git push
+
+  List the newest commit first, as above. If you'd rather have a single revert
+  commit:
+
+  git revert --no-commit 6def610 98aa3c7
+  git commit -m "Revert last 2 pushes"
+  git push
+
+  Alternative: erase them from history. Only do this if nobody else has pulled
+  these commits. The repo also has commits from adam-otu, so check with your
+  collaborators first.
+
+  git branch backup-before-reset    # keeps a copy of the two commits
+  git reset --hard b56580f
+  git push --force-with-lease
+
+  What gets undone either way:
+  - The error log changes in the backend code, README and its test.
+  - The added tests in test_backend.py and test_transaction_processor.py.
+  - The saved prompt log in 98aa3c7 is removed.
+  - claude-code-prompt moves from claude_prompts/ back to backend/.
+
+  To keep any of these, such as the new tests, revert only 6def610 or restore
+  those files afterwards.
+
+  I only looked at the history and haven't changed anything. I can run the
+  revert for you if you like.
+
+❯ I want last 2 reverted
+
+⏺ I'll revert both with new commits, which keeps the history, then push.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ I reverted your last 2 pushes and pushed the result to origin/main. The files
+  now match b56580f ("Fix TransactionProcessor: unknown users and max credit")
+  exactly.
+
+  Two new commits did it, so the original two are still in the history:
+  - 8d784bc: Revert "update error logs"
+  - 4ef112c: Revert "add more tests"
+
+  I didn't run the tests after reverting.
+
+  If you want those changes back later, run:
+
+  git revert --no-edit 4ef112c 8d784bc
+  git push
