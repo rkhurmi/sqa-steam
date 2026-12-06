@@ -93,12 +93,22 @@ class TransactionProcessor:
 
     def _sell(self, transaction: Transaction) -> None:
         """
-        03 sell: put a game on the available games list.
+        03 sell: put a game on the available games list, unless the name is taken.
 
         Parameters:
             transaction - holds game_name, seller and price_cents
         Returns nothing.
         """
+        if self._has_unknown_user(transaction, transaction.seller):
+            return
+        # Sessions on the same day can't see each other's listings, so check here.
+        if self._available_games.exists(transaction.game_name):
+            self._logger.constraint_error(
+                "DuplicateGame",
+                f"game {transaction.game_name} is already for sale",
+                transaction,
+            )
+            return
         self._available_games.add_game(transaction.game_name, transaction.seller,
                                        transaction.price_cents)
 
@@ -111,6 +121,8 @@ class TransactionProcessor:
             transaction - holds game_name, seller, buyer and price_cents
         Returns nothing.
         """
+        if self._has_unknown_user(transaction, transaction.buyer, transaction.seller):
+            return
         if self._collection.owns(transaction.buyer, transaction.game_name):
             self._logger.constraint_error(
                 "AlreadyOwned",
@@ -137,6 +149,8 @@ class TransactionProcessor:
             transaction - holds buyer, seller and credit_cents
         Returns nothing.
         """
+        if self._has_unknown_user(transaction, transaction.buyer, transaction.seller):
+            return
         if self._accounts.get_credit(transaction.seller) < transaction.credit_cents:
             self._logger.constraint_error(
                 "InsufficientCredit",
@@ -171,6 +185,26 @@ class TransactionProcessor:
             )
             return
         self._accounts.change_credit(transaction.username, transaction.credit_cents)
+
+    def _has_unknown_user(self, transaction: Transaction, *usernames: str) -> bool:
+        """
+        Report the first username that has no account, e.g. one deleted by an
+        earlier session the same day.
+
+        Parameters:
+            transaction - the transaction being applied
+            usernames   - the accounts the transaction needs
+        Returns True if one is missing, so the transaction must be skipped.
+        """
+        for username in usernames:
+            if not self._accounts.exists(username):
+                self._logger.constraint_error(
+                    "UnknownUser",
+                    f"user {username} does not exist",
+                    transaction,
+                )
+                return True
+        return False
 
     def load_files(self, accounts_path: str, games_path: str, collection_path: str) -> None:
         """
