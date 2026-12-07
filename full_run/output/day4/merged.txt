@@ -1,0 +1,8 @@
+06 tester02        BS 000050.00
+04 Night Run                  selluser        tester02        012.50
+00                    000000.00
+04 Night Run                  selluser        abcdefghijklmno 012.50
+03 Long Name Game             abcdefghijklmno 020.00
+00                    000000.00
+02 newuser01       FS 001100.00
+00                    000000.00

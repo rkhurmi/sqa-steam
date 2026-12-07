@@ -1,0 +1,8 @@
+admin           AA 001000.00
+fulluser        FS 000750.00
+buyuser         BS 000510.00
+selluser        SS 000535.00
+richuser        FS 999980.00
+abcdefghijklmno FS 000107.50
+tester02        BS 000037.50
+END                         

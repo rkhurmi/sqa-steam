@@ -1,0 +1,3 @@
+01 tester02        BS 000000.00
+05 newuser01       fulluser        000010.00
+00                    000000.00

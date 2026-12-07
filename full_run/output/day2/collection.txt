@@ -1,0 +1,5 @@
+Hades                      buyuser        
+Hollow Quest               newuser01      
+Portal 2                   fulluser       
+Stardew Valley             buyuser        
+END                                       

@@ -1,0 +1,10 @@
+04 Stardew Valley             selluser        buyuser         015.00
+06 buyuser         BS 000020.00
+00                    000000.00
+03 Hollow Quest               fulluser        010.00
+06 fulluser        FS 000050.00
+00                    000000.00
+01 newuser01       FS 000000.00
+06 newuser01       FS 000100.00
+05 buyuser         selluser        000005.00
+00                    000000.00
