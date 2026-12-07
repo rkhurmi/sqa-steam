@@ -1,3 +1,6 @@
+Enter command:
 Enter username:
-Login successful, welcome sellstduser1 (sell-standard).
+Login successful. Welcome sellstduser1 (SS).
+Enter command:
 Logout successful.
+Enter command:

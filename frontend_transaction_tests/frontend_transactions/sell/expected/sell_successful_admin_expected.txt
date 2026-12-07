@@ -1,6 +1,10 @@
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
+Login successful. Welcome admuser1 (AA).
+Enter command:
 Enter game name:
 Enter price:
-Listed Chrono Odyssey for sale at $25.00.
+Game Chrono Odyssey listed for sale at 25.00.
+Enter command:
 Logout successful.
+Enter command:

@@ -1,8 +1,15 @@
+Enter command:
 Enter username:
-Login successful, welcome fullstduser1 (full-standard).
+Login successful. Welcome fullstduser1 (FS).
+Enter command:
 Enter search query:
-User: fullstduser1 FS
-User: fullstd02 FS
-User: buystduser1 BS
-User: sellstduser1 SS
+Games matching "std":
+No games found.
+Users matching "std":
+fullstduser1
+fullstd02
+buystduser1
+sellstduser1
+Enter command:
 Logout successful.
+Enter command:

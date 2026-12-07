@@ -1,8 +1,12 @@
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
-Enter username to delete:
+Login successful. Welcome admuser1 (AA).
+Enter command:
+Enter username:
 User sellstduser1 deleted.
+Enter command:
 Enter game name:
-Enter seller username:
-ERROR: Seller not found.
+Error: game does not exist.
+Enter command:
 Logout successful.
+Enter command:

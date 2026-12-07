@@ -1,5 +1,14 @@
+Enter command:
 Enter username:
-Login successful, welcome buystduser1 (buy-standard).
+Login successful. Welcome buystduser1 (BS).
+Enter command:
 Enter search query:
-No results found.
+Games matching "GAME0":
+game01 - admuser1 - 30.00
+game02 - admuser1 - 20.00
+game03 - admuser1 - 10.00
+Users matching "GAME0":
+No users found.
+Enter command:
 Logout successful.
+Enter command:

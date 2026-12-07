@@ -1,3 +1,6 @@
+Enter command:
 Enter username:
-Login successful, welcome buystduser1 (buy-standard).
+Login successful. Welcome buystduser1 (BS).
+Enter command:
 Logout successful.
+Enter command:

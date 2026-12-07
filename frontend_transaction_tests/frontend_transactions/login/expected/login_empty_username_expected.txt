@@ -1,2 +1,3 @@
+Enter command:
 Enter username:
-ERROR: Username cannot be blank.
+Error: user does not exist.

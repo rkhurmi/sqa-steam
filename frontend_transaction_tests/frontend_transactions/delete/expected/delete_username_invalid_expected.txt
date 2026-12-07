@@ -1,5 +1,9 @@
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
-Enter username to delete:
-ERROR: Username not found.
+Login successful. Welcome admuser1 (AA).
+Enter command:
+Enter username:
+Error: user does not exist.
+Enter command:
 Logout successful.
+Enter command:

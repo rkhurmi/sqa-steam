@@ -1,7 +1,14 @@
-ERROR: You must log in first.
-ERROR: You must log in first.
-ERROR: You must log in first.
-ERROR: You must log in first.
+Enter command:
+Error: you must log in first.
+Enter command:
+Error: you must log in first.
+Enter command:
+Error: you must log in first.
+Enter command:
+Error: you must log in first.
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
+Login successful. Welcome admuser1 (AA).
+Enter command:
 Logout successful.
+Enter command:

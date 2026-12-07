@@ -1,4 +1,8 @@
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
+Login successful. Welcome admuser1 (AA).
+Enter command:
 Logout successful.
-ERROR: You must log in first.
+Enter command:
+Error: you must log in first.
+Enter command:

@@ -1,13 +1,18 @@
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
-Enter new username:
-Enter user type (admin, full-standard, buy-standard, sell-standard):
+Login successful. Welcome admuser1 (AA).
+Enter command:
+Enter username:
+Enter user type:
 User newuser21 created.
-Enter username to delete:
+Enter command:
+Enter username:
 User fullstd02 deleted.
+Enter command:
 Enter buyer username:
 Enter seller username:
-Enter game name:
-Enter refund amount:
-Refunded $10.00 from sellstduser1 to buystduser1.
+Enter amount:
+Refund of 10.00 from richvendor1 to buystduser1 complete.
+Enter command:
 Logout successful.
+Enter command:

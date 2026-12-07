@@ -1,5 +1,9 @@
+Enter command:
 Enter username:
-Login successful, welcome fullstduser1 (full-standard).
+Login successful. Welcome fullstduser1 (FS).
+Enter command:
 Enter search query:
-ERROR: Search query cannot be blank.
+Error: invalid search query.
+Enter command:
 Logout successful.
+Enter command:

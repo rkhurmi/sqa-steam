@@ -1,6 +1,10 @@
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
-Enter amount to add:
-Enter username to credit:
-Added $50.00 credit to fullstduser1.
+Login successful. Welcome admuser1 (AA).
+Enter command:
+Enter amount:
+Enter username:
+Added 50.00 credit to fullstduser1.
+Enter command:
 Logout successful.
+Enter command:

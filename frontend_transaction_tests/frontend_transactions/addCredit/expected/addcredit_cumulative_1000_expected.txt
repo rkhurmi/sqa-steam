@@ -1,7 +1,12 @@
+Enter command:
 Enter username:
-Login successful, welcome buystduser1 (buy-standard).
-Enter amount to add:
-Added $600.00 credit to buystduser1.
-Enter amount to add:
-Added $400.00 credit to buystduser1.
+Login successful. Welcome buystduser1 (BS).
+Enter command:
+Enter amount:
+Added 600.00 credit to buystduser1.
+Enter command:
+Enter amount:
+Added 400.00 credit to buystduser1.
+Enter command:
 Logout successful.
+Enter command:

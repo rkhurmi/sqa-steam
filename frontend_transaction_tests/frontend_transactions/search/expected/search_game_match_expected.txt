@@ -1,5 +1,12 @@
+Enter command:
 Enter username:
-Login successful, welcome fullstduser1 (full-standard).
+Login successful. Welcome fullstduser1 (FS).
+Enter command:
 Enter search query:
-Game: Stardew Valley sellstduser1 15.00
+Games matching "Stardew":
+Stardew Valley - sellstduser1 - 15.00
+Users matching "Stardew":
+No users found.
+Enter command:
 Logout successful.
+Enter command:
