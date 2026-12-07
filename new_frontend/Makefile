@@ -1,5 +1,5 @@
 # Builds the Front End into ./frontend
-# Command: make -> ./frontend data/users.txt data/games.txt data/collection.txt daily_transactions.txt
+# Command: make -> ./frontend sample_data/users.txt sample_data/games.txt sample_data/collection.txt daily_transactions.txt
 
 
 CXX      = g++

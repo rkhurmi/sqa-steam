@@ -11,7 +11,7 @@
 //   3. game collection file         (read at every login, never changed)
 //   4. daily transaction file       (appended to at every logout)
 //
-// How to run:   make            (in phase2/, builds ./frontend)
+// How to run:   make            (in new_frontend/, builds ./frontend)
 //               ./frontend users.txt games.txt collection.txt transout.atf
 //               ./frontend users.txt games.txt collection.txt transout.atf < session.inp
 

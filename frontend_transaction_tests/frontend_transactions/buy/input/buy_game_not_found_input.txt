@@ -4,5 +4,4 @@ addcredit
 20.00
 buy
 Nonexistent Game
-sellstduser1
 logout

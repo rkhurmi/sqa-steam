@@ -2,5 +2,5 @@ login
 admuser1
 create
 anotheruser1
-full-standard
+FS
 logout

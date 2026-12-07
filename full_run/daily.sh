@@ -58,8 +58,8 @@ case "$session_count" in
     ''|*[!0-9]*|0) echo "No sessions to run" >&2; exit 1 ;;
 esac
 
-# the backend/.venv Python is used when it exists
-PYTHON="$PROJECT_DIR/backend/.venv/bin/python"
+# the project .venv Python is used when it exists
+PYTHON="$PROJECT_DIR/.venv/bin/python"
 [ -x "$PYTHON" ] || PYTHON=python3
 
 make -C "$PROJECT_DIR/new_frontend"

@@ -5,6 +5,7 @@ frontend_code/daily_transactions.txt
 # new_frontend build artifacts
 new_frontend/build/
 new_frontend/frontend
+new_frontend/daily_transactions.txt
 
 # test-run outputs: every run writes a new timestamped folder under actual/
 frontend_transaction_tests/actual/*
