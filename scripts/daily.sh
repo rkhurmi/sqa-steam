@@ -10,7 +10,7 @@
 #   ./scripts/daily.sh <old_data_dir> <out_dir> [sessions_dir]
 #
 #   old_data_dir  holds users.txt, games.txt and collection.txt (not changed)
-#   out_dir       receives the session files, merged.atf and the new data files
+#   out_dir       receives the session files, merged.txt and the new data files
 #   sessions_dir  holds one .txt input file per session, run in name order.
 #                 Leave it out to type the sessions in yourself; SESSIONS sets
 #                 how many (default 3), and "end" finishes each one.
@@ -65,14 +65,14 @@ PYTHON="$PROJECT_DIR/backend/.venv/bin/python"
 make -C "$PROJECT_DIR/new_frontend"
 
 # remove results of an earlier run, so nothing stale gets merged
-rm -f "$OUT_DIR"/session_*.atf "$OUT_DIR/merged.atf" \
+rm -f "$OUT_DIR"/session_*.txt "$OUT_DIR/merged.txt" \
     "$OUT_DIR/users.txt" "$OUT_DIR/games.txt" "$OUT_DIR/collection.txt"
 
 # ---- step 1: Front End, once per session -----------------------------------
 session_files=()
 for ((i = 0; i < session_count; i++)); do
     number=$(printf %03d $((i + 1)))
-    session_file="$OUT_DIR/session_$number.atf"
+    session_file="$OUT_DIR/session_$number.txt"
     # create it now, so a session that records nothing still has a file
     : > "$session_file"
     session_files+=("$session_file")
@@ -89,11 +89,11 @@ for ((i = 0; i < session_count; i++)); do
 done
 
 # ---- step 2: merge ---------------------------------------------------------
-cat "${session_files[@]}" > "$OUT_DIR/merged.atf"
+cat "${session_files[@]}" > "$OUT_DIR/merged.txt"
 
 # ---- step 3: Back End ------------------------------------------------------
 echo "--- Back End ---"
-PYTHONPATH="$PROJECT_DIR" "$PYTHON" -m backend.src.backend "$OUT_DIR/merged.atf" \
+PYTHONPATH="$PROJECT_DIR" "$PYTHON" -m backend.src.backend "$OUT_DIR/merged.txt" \
     "$OLD_DIR/users.txt" "$OLD_DIR/games.txt" "$OLD_DIR/collection.txt" \
     "$OUT_DIR/users.txt" "$OUT_DIR/games.txt" "$OUT_DIR/collection.txt"
 
