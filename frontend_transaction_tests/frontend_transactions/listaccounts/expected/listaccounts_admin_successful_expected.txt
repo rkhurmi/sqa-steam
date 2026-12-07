@@ -1,11 +1,16 @@
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
-admuser1 AA 0.00
-fullstduser1 FS 0.00
-fullstd02 FS 0.00
-buystduser1 BS 0.00
-sellstduser1 SS 0.00
-admidle1 AA 0.00
-richbuyer1 FS 999500.00
-richvendor1 SS 999990.00
+Login successful. Welcome admuser1 (AA).
+Enter command:
+Active accounts:
+admuser1 - AA - 0.00
+fullstduser1 - FS - 0.00
+fullstd02 - FS - 0.00
+buystduser1 - BS - 0.00
+sellstduser1 - SS - 0.00
+admidle1 - AA - 0.00
+richbuyer1 - FS - 999500.00
+richvendor1 - SS - 999990.00
+Enter command:
 Logout successful.
+Enter command:

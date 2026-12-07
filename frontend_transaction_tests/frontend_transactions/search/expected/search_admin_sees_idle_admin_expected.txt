@@ -1,6 +1,13 @@
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
+Login successful. Welcome admuser1 (AA).
+Enter command:
 Enter search query:
-User: admuser1 AA
-User: admidle1 AA
+Games matching "adm":
+No games found.
+Users matching "adm":
+admuser1
+admidle1
+Enter command:
 Logout successful.
+Enter command:

@@ -2,5 +2,5 @@ login
 admuser1
 create
 newuser02
-buy-standard
+BS
 logout

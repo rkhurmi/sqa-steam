@@ -1,4 +1,8 @@
+Enter command:
 Enter username:
-Login successful, welcome fullstduser1 (full-standard).
-ERROR: Permission denied, listaccounts requires admin privileges.
+Login successful. Welcome fullstduser1 (FS).
+Enter command:
+Error: permission denied.
+Enter command:
 Logout successful.
+Enter command:

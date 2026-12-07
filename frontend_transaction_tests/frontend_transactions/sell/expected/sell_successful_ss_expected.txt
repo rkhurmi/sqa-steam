@@ -1,6 +1,10 @@
+Enter command:
 Enter username:
-Login successful, welcome sellstduser1 (sell-standard).
+Login successful. Welcome sellstduser1 (SS).
+Enter command:
 Enter game name:
 Enter price:
-Listed Hollow Quest for sale at $5.00.
+Game Hollow Quest listed for sale at 5.00.
+Enter command:
 Logout successful.
+Enter command:

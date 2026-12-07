@@ -1,0 +1,11 @@
+login
+buystduser1
+addcredit
+10.00
+logout
+end
+login
+fullstduser1
+addcredit
+20.00
+logout

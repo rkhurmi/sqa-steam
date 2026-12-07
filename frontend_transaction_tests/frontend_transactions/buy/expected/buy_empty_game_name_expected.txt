@@ -1,5 +1,9 @@
+Enter command:
 Enter username:
-Login successful, welcome fullstduser1 (full-standard).
+Login successful. Welcome fullstduser1 (FS).
+Enter command:
 Enter game name:
-ERROR: Game name cannot be blank.
+Error: game does not exist.
+Enter command:
 Logout successful.
+Enter command:

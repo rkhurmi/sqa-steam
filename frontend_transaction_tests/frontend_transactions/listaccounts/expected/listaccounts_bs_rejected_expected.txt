@@ -1,4 +1,8 @@
+Enter command:
 Enter username:
-Login successful, welcome buystduser1 (buy-standard).
-ERROR: Permission denied, listaccounts requires admin privileges.
+Login successful. Welcome buystduser1 (BS).
+Enter command:
+Error: permission denied.
+Enter command:
 Logout successful.
+Enter command:

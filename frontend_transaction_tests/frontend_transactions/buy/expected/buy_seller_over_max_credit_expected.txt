@@ -1,8 +1,13 @@
+Enter command:
 Enter username:
-Login successful, welcome fullstduser1 (full-standard).
-Enter amount to add:
-Added $50.00 credit to fullstduser1.
+Login successful. Welcome fullstduser1 (FS).
+Enter command:
+Enter amount:
+Added 50.00 credit to fullstduser1.
+Enter command:
 Enter game name:
 Enter seller username:
-ERROR: Credit cannot exceed $999,999.00.
+Error: credit limit exceeded.
+Enter command:
 Logout successful.
+Enter command:

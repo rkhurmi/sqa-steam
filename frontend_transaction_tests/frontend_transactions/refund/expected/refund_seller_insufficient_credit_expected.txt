@@ -1,0 +1,11 @@
+Enter command:
+Enter username:
+Login successful. Welcome admuser1 (AA).
+Enter command:
+Enter buyer username:
+Enter seller username:
+Enter amount:
+Error: insufficient credit.
+Enter command:
+Logout successful.
+Enter command:

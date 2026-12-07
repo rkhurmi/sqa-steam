@@ -4,5 +4,4 @@ delete
 sellstduser1
 buy
 Stardew Valley
-sellstduser1
 logout

@@ -2,7 +2,7 @@
 #
 # run_tests.sh
 #
-# Builds the distribution-system program, then runs every test input
+# Builds the Front End (new_frontend/frontend), then runs every test input
 # through it and saves two actual outputs per test:
 #   - actual/<run>/<transaction_type>/<test_name>_output.txt             (terminal log)
 #   - actual/<run>/<transaction_type>/transactions/<test_name>_actual_transaction.txt (daily transaction file)
@@ -18,7 +18,7 @@ SCRIPT_DIR=$(cd "$(dirname "$0")" && pwd)
 TESTS_DIR=$(cd "$SCRIPT_DIR/.." && pwd)
 PROJECT_DIR=$(cd "$TESTS_DIR/.." && pwd)
 
-CODE_DIR="$PROJECT_DIR/frontend_code"
+CODE_DIR="$PROJECT_DIR/new_frontend"
 FIXTURES_DIR="$TESTS_DIR/fixtures"
 TRANSACTIONS_DIR="$TESTS_DIR/frontend_transactions"
 # Every run gets its own folder, so earlier results are never overwritten.
@@ -28,7 +28,7 @@ case "$RUN_ID" in
     */*|.|..) echo "Run name must be a simple folder name (no slashes): $RUN_ID" >&2; exit 1 ;;
 esac
 OUTPUT_DIR="$TESTS_DIR/actual/$RUN_ID"
-PROGRAM="$CODE_DIR/distribution-system"
+PROGRAM="$CODE_DIR/frontend"
 
 ACCOUNTS_FILE="$FIXTURES_DIR/currentaccounts.txt"
 GAMES_FILE="$FIXTURES_DIR/availablegames.txt"
@@ -36,7 +36,7 @@ COLLECTION_FILE="$FIXTURES_DIR/gamescollection.txt"
 
 # ---- step 1: build the program --------------------------------------------
 echo "Building $PROGRAM"
-g++ -std=c++17 -o "$PROGRAM" "$CODE_DIR"/*.cpp
+make -C "$CODE_DIR"
 
 for fixture_file in "$ACCOUNTS_FILE" "$GAMES_FILE" "$COLLECTION_FILE"; do
     if [ ! -f "$fixture_file" ]; then

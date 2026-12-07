@@ -1,6 +1,10 @@
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
+Login successful. Welcome admuser1 (AA).
+Enter command:
 Enter game name:
 Enter price:
-ERROR: Invalid price format.
+Error: invalid price.
+Enter command:
 Logout successful.
+Enter command:

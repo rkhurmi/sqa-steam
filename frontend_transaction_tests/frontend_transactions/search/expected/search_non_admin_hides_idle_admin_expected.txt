@@ -1,5 +1,12 @@
+Enter command:
 Enter username:
-Login successful, welcome fullstduser1 (full-standard).
+Login successful. Welcome fullstduser1 (FS).
+Enter command:
 Enter search query:
-User: admuser1 AA
+Games matching "adm":
+No games found.
+Users matching "adm":
+admuser1
+Enter command:
 Logout successful.
+Enter command:

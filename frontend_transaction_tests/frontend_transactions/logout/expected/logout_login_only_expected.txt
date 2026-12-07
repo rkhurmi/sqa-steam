@@ -1,6 +1,11 @@
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
+Login successful. Welcome admuser1 (AA).
+Enter command:
 Logout successful.
+Enter command:
 Enter username:
-Login successful, welcome fullstduser1 (full-standard).
+Login successful. Welcome fullstduser1 (FS).
+Enter command:
 Logout successful.
+Enter command:

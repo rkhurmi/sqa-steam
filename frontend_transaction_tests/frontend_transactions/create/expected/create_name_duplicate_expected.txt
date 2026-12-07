@@ -1,5 +1,9 @@
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
-Enter new username:
-ERROR: Username already exists.
+Login successful. Welcome admuser1 (AA).
+Enter command:
+Enter username:
+Error: username already exists.
+Enter command:
 Logout successful.
+Enter command:

@@ -2,12 +2,11 @@ login
 admuser1
 create
 newuser21
-full-standard
+FS
 delete
 fullstd02
 refund
 buystduser1
-sellstduser1
-Retro Racer
+richvendor1
 10.00
 logout
