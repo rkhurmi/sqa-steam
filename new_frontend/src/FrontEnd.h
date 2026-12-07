@@ -1,8 +1,8 @@
 // FrontEnd.h
 //
 // FrontEnd
-// Runs the Front End: reads one command at a time until the input runs out,
-// finds the transaction with that command word and runs it. Before running a
+// Runs the Front End: reads one command at a time until "end" is entered or
+// the input runs out, finds the transaction with that command word and runs it. Before running a
 // transaction it makes the checks every command shares, in this order:
 //   1. unknown command                      -> "invalid command."
 //   2. needs a login but nobody is logged in -> "you must log in first."
@@ -30,7 +30,7 @@ public:
     // uses the files named in fileManager, with every transaction ready to run.
     FrontEnd(std::istream& input, std::ostream& output, const FileManager& fileManager);
 
-    // Reads and processes commands until the input runs out.
+    // Reads and processes commands until "end" is entered or the input runs out.
     void run();
 
 private:

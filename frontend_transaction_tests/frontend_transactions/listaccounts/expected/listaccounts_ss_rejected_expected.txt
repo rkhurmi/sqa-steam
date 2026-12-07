@@ -1,4 +1,8 @@
+Enter command:
 Enter username:
-Login successful, welcome sellstduser1 (sell-standard).
-ERROR: Permission denied, listaccounts requires admin privileges.
+Login successful. Welcome sellstduser1 (SS).
+Enter command:
+Error: permission denied.
+Enter command:
 Logout successful.
+Enter command:

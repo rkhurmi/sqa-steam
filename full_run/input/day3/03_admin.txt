@@ -1,0 +1,11 @@
+login
+admin
+create
+tester02
+BS
+refund
+newuser01
+fulluser
+10.00
+logout
+end

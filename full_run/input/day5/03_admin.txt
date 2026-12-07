@@ -1,0 +1,8 @@
+login
+admin
+addcredit
+200.00
+fulluser
+listaccounts
+logout
+end

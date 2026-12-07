@@ -1,6 +1,6 @@
 import pytest
 
-from accounts_file import AccountsFile
+from backend.src.accounts_file import AccountsFile
 
 # Sample lines in the fixed-width accounts file format.
 ADMIN_LINE = "admin           AA 001000.00"

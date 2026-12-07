@@ -1,0 +1,7 @@
+04 Long Name Game             abcdefghijklmno richuser        020.00
+06 richuser        FS 001000.00
+00                    000000.00
+03 Final Game                 fulluser        008.00
+00                    000000.00
+06 fulluser        FS 000200.00
+00                    000000.00

@@ -3,14 +3,14 @@ import sys
 
 import pytest
 
-import backend
-from backend import BackEnd
+from backend.src import backend
+from backend.src.backend import BackEnd
 
-DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
+DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "sample_data")
 
 
 def sample_paths(tmp_path):
-    """The 7 BackEnd arguments: the sample inputs in backend/data and outputs in tmp_path."""
+    """The 7 BackEnd arguments: the sample inputs in backend/sample_data and outputs in tmp_path."""
     return [
         os.path.join(DATA_DIR, "daily_transactions.txt"),
         os.path.join(DATA_DIR, "users.txt"),

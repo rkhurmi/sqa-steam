@@ -1,0 +1,3 @@
+06 tester02        BS 000050.00
+04 Night Run                  selluser        tester02        012.50
+00                    000000.00

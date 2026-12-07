@@ -1,8 +1,13 @@
+Enter command:
 Enter username:
-Login successful, welcome buystduser1 (buy-standard).
-Enter amount to add:
-Added $20.00 credit to buystduser1.
+Login successful. Welcome buystduser1 (BS).
+Enter command:
+Enter amount:
+Added 20.00 credit to buystduser1.
+Enter command:
 Enter game name:
 Enter seller username:
-Purchased Stardew Valley from sellstduser1 for $15.00.
+Purchase successful. Stardew Valley bought from sellstduser1 for 15.00.
+Enter command:
 Logout successful.
+Enter command:

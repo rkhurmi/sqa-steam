@@ -1,4 +1,4 @@
-from available_games_file import AvailableGamesFile
+from backend.src.available_games_file import AvailableGamesFile
 
 # Sample lines in the fixed-width available games file format.
 HADES_LINE = "Hades                      fulluser        025.00"

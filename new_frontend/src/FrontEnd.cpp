@@ -6,6 +6,7 @@
 
 #include "AddCreditTransaction.h"
 #include "BuyTransaction.h"
+#include "Constants.h"
 #include "CreateTransaction.h"
 #include "DeleteTransaction.h"
 #include "ListAccountsTransaction.h"
@@ -34,11 +35,11 @@ FrontEnd::FrontEnd(std::istream& input, std::ostream& output, const FileManager&
     addTransaction(std::make_unique<SearchTransaction>());
 }
 
-// Reads and processes commands until the input runs out.
+// Reads and processes commands until "end" is entered or the input runs out.
 void FrontEnd::run() {
     while (true) {
         std::string commandName = console.prompt("Enter command:");
-        if (!console.hasInput()) {
+        if (!console.hasInput() || commandName == Config::COMMAND_END) {
             break;
         }
         processCommand(commandName);

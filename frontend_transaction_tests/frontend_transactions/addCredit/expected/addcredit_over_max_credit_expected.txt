@@ -1,5 +1,9 @@
+Enter command:
 Enter username:
-Login successful, welcome richbuyer1 (full-standard).
-Enter amount to add:
-ERROR: Credit cannot exceed $999,999.00.
+Login successful. Welcome richbuyer1 (FS).
+Enter command:
+Enter amount:
+Error: credit limit exceeded.
+Enter command:
 Logout successful.
+Enter command:

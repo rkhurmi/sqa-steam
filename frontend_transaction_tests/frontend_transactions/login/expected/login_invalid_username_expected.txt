@@ -1,2 +1,4 @@
+Enter command:
 Enter username:
-ERROR: Username not found.
+Error: user does not exist.
+Enter command:

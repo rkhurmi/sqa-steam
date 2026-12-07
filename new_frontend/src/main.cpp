@@ -2,7 +2,7 @@
 //
 // Front End for the Digital Games Distribution System (CSCI 3060U).
 // A point-of-purchase terminal: reads transactions (login, logout, create,
-// delete, sell, buy, refund, addcredit, list, listaccounts, search) one line at a
+// delete, sell, buy, refund, addcredit, list, listaccounts, search, end) one line at a
 // time from standard input and prints prompts and results to standard output.
 //
 // The four files are given on the command line, in this order:
@@ -11,7 +11,7 @@
 //   3. game collection file         (read at every login, never changed)
 //   4. daily transaction file       (appended to at every logout)
 //
-// How to run:   make            (in phase2/, builds ./frontend)
+// How to run:   make            (in new_frontend/, builds ./frontend)
 //               ./frontend users.txt games.txt collection.txt transout.atf
 //               ./frontend users.txt games.txt collection.txt transout.atf < session.inp
 
@@ -23,7 +23,7 @@
 // Number of command-line arguments expected after the program name.
 static const int FILE_ARGUMENT_COUNT = 4;
 
-// Checks the command line, then runs the Front End on the terminal until the input ends.
+// Checks the command line, then runs the Front End on the terminal until "end" or the end of input.
 int main(int argc, char* argv[]) {
     if (argc != FILE_ARGUMENT_COUNT + 1) {
         std::cerr << "Usage: " << argv[0]

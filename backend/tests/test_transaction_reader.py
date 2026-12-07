@@ -1,7 +1,7 @@
 import pytest
 
-from error_logger import ErrorLogger
-from transaction_reader import TransactionReader, money_to_cents, read_field
+from backend.src.error_logger import ErrorLogger
+from backend.src.transaction_reader import TransactionReader, money_to_cents, read_field
 
 # Sample lines in the fixed-width daily transaction file format.
 CREATE_LINE = "01 newuser         FS 000050.00"

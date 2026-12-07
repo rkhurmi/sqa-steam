@@ -1,7 +1,12 @@
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
-Enter new username:
-ERROR: Username must be between 1 and 15 characters.
-Enter new username:
-ERROR: Username must be between 1 and 15 characters.
+Login successful. Welcome admuser1 (AA).
+Enter command:
+Enter username:
+Error: invalid username.
+Enter command:
+Enter username:
+Error: username too long.
+Enter command:
 Logout successful.
+Enter command:

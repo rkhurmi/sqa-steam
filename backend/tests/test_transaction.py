@@ -1,4 +1,4 @@
-from transaction import Transaction
+from backend.src.transaction import Transaction
 
 
 class TestTransaction:

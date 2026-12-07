@@ -1,0 +1,9 @@
+login
+richuser
+buy
+Long Name Game
+abcdefghijklmno
+addcredit
+1000.00
+logout
+end

@@ -1,0 +1,8 @@
+03 Night Run                  selluser        012.50
+00                    000000.00
+06 newuser01       FS 000600.00
+06 newuser01       FS 000400.00
+00                    000000.00
+01 tester02        BS 000000.00
+05 newuser01       fulluser        000010.00
+00                    000000.00

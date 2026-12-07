@@ -1,5 +1,9 @@
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
+Login successful. Welcome admuser1 (AA).
+Enter command:
 Enter game name:
-ERROR: Game name already exists.
+Error: game name already exists.
+Enter command:
 Logout successful.
+Enter command:

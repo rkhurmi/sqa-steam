@@ -1,9 +1,15 @@
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
-Enter username to delete:
+Login successful. Welcome admuser1 (AA).
+Enter command:
+Enter username:
 User sellstduser1 deleted.
-game01 30.00
-game02 20.00
-game03 10.00
-Gold Rush 20.00
+Enter command:
+Games for sale:
+game01 - admuser1 - 30.00
+game02 - admuser1 - 20.00
+game03 - admuser1 - 10.00
+Gold Rush - richvendor1 - 20.00
+Enter command:
 Logout successful.
+Enter command:

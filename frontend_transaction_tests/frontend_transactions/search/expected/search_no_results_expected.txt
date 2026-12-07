@@ -1,5 +1,12 @@
+Enter command:
 Enter username:
-Login successful, welcome fullstduser1 (full-standard).
+Login successful. Welcome fullstduser1 (FS).
+Enter command:
 Enter search query:
-No results found.
+Games matching "zzz":
+No games found.
+Users matching "zzz":
+No users found.
+Enter command:
 Logout successful.
+Enter command:

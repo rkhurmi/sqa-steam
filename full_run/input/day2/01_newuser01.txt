@@ -1,0 +1,8 @@
+login
+newuser01
+buy
+Hollow Quest
+fulluser
+list
+logout
+end

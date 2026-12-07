@@ -1,0 +1,12 @@
+login
+fulluser
+sell
+Hollow Quest
+10.00
+addcredit
+50.00
+buy
+Hades
+fulluser
+logout
+end

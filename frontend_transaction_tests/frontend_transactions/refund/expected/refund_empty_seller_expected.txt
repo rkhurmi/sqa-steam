@@ -1,6 +1,10 @@
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
+Login successful. Welcome admuser1 (AA).
+Enter command:
 Enter buyer username:
 Enter seller username:
-ERROR: Seller username cannot be blank.
+Error: user does not exist.
+Enter command:
 Logout successful.
+Enter command:

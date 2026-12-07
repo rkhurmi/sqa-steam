@@ -1,7 +1,7 @@
 import pytest
 
-from error_logger import ErrorLogger
-from transaction import Transaction
+from backend.src.error_logger import ErrorLogger
+from backend.src.transaction import Transaction
 
 
 class TestConstraintError:

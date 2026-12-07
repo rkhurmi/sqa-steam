@@ -1,6 +1,10 @@
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
-Enter amount to add:
-Enter username to credit:
-ERROR: Cannot add more than $1000.00 in credit per session.
+Login successful. Welcome admuser1 (AA).
+Enter command:
+Enter amount:
+Enter username:
+Error: session credit limit exceeded.
+Enter command:
 Logout successful.
+Enter command:

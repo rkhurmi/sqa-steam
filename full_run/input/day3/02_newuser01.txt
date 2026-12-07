@@ -1,0 +1,8 @@
+login
+newuser01
+addcredit
+600.00
+addcredit
+400.00
+logout
+end

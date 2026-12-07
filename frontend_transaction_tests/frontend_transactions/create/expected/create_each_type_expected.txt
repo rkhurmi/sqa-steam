@@ -1,15 +1,22 @@
+Enter command:
 Enter username:
-Login successful, welcome admuser1 (admin).
-Enter new username:
-Enter user type (admin, full-standard, buy-standard, sell-standard):
+Login successful. Welcome admuser1 (AA).
+Enter command:
+Enter username:
+Enter user type:
 User newadmin01 created.
-Enter new username:
-Enter user type (admin, full-standard, buy-standard, sell-standard):
+Enter command:
+Enter username:
+Enter user type:
 User newfullstd01 created.
-Enter new username:
-Enter user type (admin, full-standard, buy-standard, sell-standard):
+Enter command:
+Enter username:
+Enter user type:
 User newbuystd01 created.
-Enter new username:
-Enter user type (admin, full-standard, buy-standard, sell-standard):
+Enter command:
+Enter username:
+Enter user type:
 User newsellstd01 created.
+Enter command:
 Logout successful.
+Enter command:

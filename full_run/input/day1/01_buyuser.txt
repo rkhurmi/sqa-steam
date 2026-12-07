@@ -1,0 +1,12 @@
+login
+buyuser
+buy
+Stardew Valley
+selluser
+addcredit
+20.00
+buy
+Pricey Game
+selluser
+logout
+end
