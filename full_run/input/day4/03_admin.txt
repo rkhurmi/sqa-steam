@@ -1,0 +1,8 @@
+login
+admin
+listaccounts
+delete
+newuser01
+listaccounts
+logout
+end

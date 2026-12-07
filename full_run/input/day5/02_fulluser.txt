@@ -1,0 +1,9 @@
+login
+ghostuser
+login
+fulluser
+sell
+Final Game
+8.00
+logout
+end

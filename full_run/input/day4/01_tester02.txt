@@ -1,0 +1,9 @@
+login
+tester02
+addcredit
+50.00
+buy
+Night Run
+selluser
+logout
+end

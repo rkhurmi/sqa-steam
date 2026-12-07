@@ -7,7 +7,7 @@
 #   3. runs the Back End on the merged file to write the new data files
 #
 # Usage:
-#   ./scripts/daily.sh <old_data_dir> <out_dir> [sessions_dir]
+#   ./full_run/daily.sh <old_data_dir> <out_dir> [sessions_dir]
 #
 #   old_data_dir  holds users.txt, games.txt and collection.txt (not changed)
 #   out_dir       receives the session files, merged.txt and the new data files
@@ -16,8 +16,8 @@
 #                 how many (default 3), and "end" finishes each one.
 #
 # Examples:
-#   ./scripts/daily.sh new_frontend/sample_data output/day1 sessions/day1
-#   SESSIONS=2 ./scripts/daily.sh new_frontend/sample_data output/day1
+#   ./full_run/daily.sh new_frontend/sample_data full_run/output/day1 full_run/input/day1
+#   SESSIONS=2 ./full_run/daily.sh new_frontend/sample_data full_run/output/day1
 
 set -eu
 

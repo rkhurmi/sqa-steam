@@ -1,0 +1,15 @@
+login
+admin
+create
+newuser01
+FS
+addcredit
+100.00
+newuser01
+refund
+buyuser
+selluser
+5.00
+listaccounts
+logout
+end
